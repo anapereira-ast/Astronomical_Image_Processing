@@ -330,4 +330,4 @@ The second image presents the final color composite of NGC 300 following inter-b
 
 *NGC 300 — Final color composite after RGB/LRGB stretching.*
 
-**Note:** These color composites represent additional visualization products generated after calibration, alignment, and stacking. The RGB composition and color adjustments are not part of the automated calibration workflow.
+
