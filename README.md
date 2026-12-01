@@ -318,7 +318,7 @@ The following images present two final visualizations obtained from the same obs
 
 The first image was generated using the RGB composition method introduced by Lupton et al. (2004), applying an inverse hyperbolic sine (*asinh*) stretch. This approach preserves faint structures in the spiral arms while retaining details in the bright central region.
 
-![NGC 300 RGB composition using Lupton stretching](docs/images/NGC300_RGB_Lupton.png)
+![NGC 300 RGB composition using Lupton stretching](docs/images/RGB_FINAL.png)
 
 *NGC 300 — RGB composite using the Lupton et al. (2004) color-mapping method.*
 
@@ -326,7 +326,7 @@ The first image was generated using the RGB composition method introduced by Lup
 
 The second image presents the final color composite of NGC 300 following inter-band alignment and RGB/LRGB stretching, with color adjustments that enhance the contrast between the central bulge and the spiral structure.
 
-![NGC 300 final RGB LRGB composition](docs/images/NGC300_LRGB.png)
+![NGC 300 final RGB LRGB composition](docs/images/NGC300_LRGB_FINAL.png)
 
 *NGC 300 — Final color composite after RGB/LRGB stretching.*
 
