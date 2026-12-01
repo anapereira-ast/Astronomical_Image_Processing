@@ -1,1 +1,0 @@
-# Ckoirama Image Processing 
