@@ -25,7 +25,7 @@ The recorded pixel values contain more than light from the astronomical target: 
 
 **Exposure time and image saturation.** Longer science exposures can improve the detection of faint objects, but bright sources may reach the detector's saturation limit. When a pixel accumulates more charge than it can hold, excess charge can spill into neighboring pixels, often along a CCD column. This is called **blooming** or **bleeding**. It is not caused by exceeding one universal maximum exposure time: saturation depends on the brightness of the source, the detector's full-well capacity, and the exposure duration. Anti-blooming CCD designs can reduce this effect.
 
-![Comparison of saturated stellar images showing vertical CCD bleeding and its reduction with anti-blooming technology.](docs/images/ccd_blooming_reference.webp)
+![CCD blooming comparison](docs/images/ccd_blooming_reference.png)
 
 *Example of CCD blooming: (a) a saturated bright star produces a long vertical streak; (b) the streak is reduced with an anti-blooming CCD. Literature illustration (not an observation from Ckoirama). Figure credited to Neely & Janesick (1993), as reproduced in Howell, **Handbook of CCD Astronomy**, Fig. 2.6. **Check reproduction rights before distributing this third-party figure in a public repository.***
 
