@@ -307,3 +307,27 @@ These tests do not replace validation with the original observational data.
 ## Project notes
 
 The code was reorganized from six working Jupyter notebooks to support reproducibility and clearer documentation while keeping the original core calculations as similar as possible. The observational data are distributed separately from the repository. Users should check that they are authorized to share or reuse the example dataset and any third-party figures.
+
+## Final Results: NGC 300
+
+After calibration, alignment, and stacking of the observations acquired through the G, R, and I filters, the processed images can be combined to produce color representations of NGC 300.
+
+The following images present two final visualizations obtained from the same observational dataset using different color-composition and stretching approaches.
+
+### 1. RGB Composite — Lupton et al. (2004)
+
+The first image was generated using the RGB composition method introduced by Lupton et al. (2004), applying an inverse hyperbolic sine (*asinh*) stretch. This approach preserves faint structures in the spiral arms while retaining details in the bright central region.
+
+![NGC 300 RGB composition using Lupton stretching](docs/images/NGC300_RGB_Lupton.png)
+
+*NGC 300 — RGB composite using the Lupton et al. (2004) color-mapping method.*
+
+### 2. Final RGB/LRGB Composite
+
+The second image presents the final color composite of NGC 300 following inter-band alignment and RGB/LRGB stretching, with color adjustments that enhance the contrast between the central bulge and the spiral structure.
+
+![NGC 300 final RGB LRGB composition](docs/images/NGC300_LRGB.png)
+
+*NGC 300 — Final color composite after RGB/LRGB stretching.*
+
+**Note:** These color composites represent additional visualization products generated after calibration, alignment, and stacking. The RGB composition and color adjustments are not part of the automated calibration workflow.
