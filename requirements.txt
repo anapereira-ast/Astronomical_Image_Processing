@@ -1,0 +1,10 @@
+# Use Python 3.11–3.13; install into a virtual environment.
+numpy>=1.26
+scipy>=1.11
+astropy>=6.0
+ccdproc>=2.4
+astroalign>=2.5
+matplotlib>=3.8
+tqdm>=4.66
+jupyterlab>=4.2
+ipykernel>=6.29

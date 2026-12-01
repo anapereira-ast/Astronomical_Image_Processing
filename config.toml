@@ -1,0 +1,14 @@
+# All relative paths are resolved relative to THIS config file.
+[paths]
+raw_data = "data/raw"
+processed_data = "data/processed"
+
+[processing]
+filters = ["g", "r", "i"]
+expected_shape = [4096, 4096]  # original instrument: 4096x4096; set [] to accept any 2-D size
+strict_dark_exposure = true    # refuse science/dark EXPTIME mismatch when known
+
+[alignment]
+input_stage = "calibrated"     # "calibrated" (recommended) or "cleaned"
+reference_filter = "r"        # choose filter of reference FITS
+reference_image = ""           # exact existing FITS filename, e.g. "reference.fit"; blank => first sorted
